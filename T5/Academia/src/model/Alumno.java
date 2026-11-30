@@ -21,8 +21,6 @@ public class Alumno {
         this.correo = correo;
         this.dni = dni;
         this.asignaturas = new ArrayList<>();
-        this.asignaturas.add(new Asignatura(1,"FOL"));
-        this.asignaturas.add(new Asignatura(2,"IPE"));
     }
 
     public void mostrarDatos(){
