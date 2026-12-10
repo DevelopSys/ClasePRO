@@ -23,7 +23,7 @@ public class Asignatura {
         // %s -> string
         // %d -> number
         // %n -> salto linea
-        System.out.printf("ID: %d Nombre: %s%n",getId(),getNombre());
+        System.out.printf("ID: %d Nombre: %s Nota: %.2f %n",getId(),getNombre(),getCalificacion());
     }
 
 

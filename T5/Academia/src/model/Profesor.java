@@ -11,7 +11,7 @@ import lombok.Setter;
 @AllArgsConstructor
 public class Profesor {
 
-    private String  nombre, correo, dni;
+    private String nombre, correo, dni;
     private int salario;
 
     public Profesor(String nombre, String correo, String dni) {
@@ -21,10 +21,18 @@ public class Profesor {
         this.salario = 1000;
     }
 
-    public void mostrarDatos(){
+    public void mostrarDatos() {
         System.out.println("nombre = " + nombre);
         System.out.println("correo = " + correo);
         System.out.println("dni = " + dni);
         System.out.println("salario = " + salario);
+    }
+
+    public void calificar(Alumno alumno) {
+        alumno.getAsignaturas().forEach(item -> {
+            double nota = (Math.random() * 9) + 1;
+            item.setCalificacion(nota);
+            salario = nota<5 ? salario+ 100 : salario;
+        });
     }
 }
